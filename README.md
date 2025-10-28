@@ -11,6 +11,7 @@ python scripts/resize_dataset.py
 python train_resnet.py
 python train_efficientnet.py
 python train_vit.py
+python train_vlm_classifier.py
 
 # For the next three commands select model from inside file
 
