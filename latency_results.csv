@@ -1,0 +1,7 @@
+model,base_latency,optimization,opt_latency
+resnet,23.636,onnx,17.790
+efficientnet,27.773,onnx,54.654
+vit,101.873,onnx,77.880
+resnet,22.699,torchscript,11.554
+efficientnet,29.268,torchscript,46.080
+vit,94.981,torchscript,103.128
